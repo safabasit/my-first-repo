@@ -1,0 +1,195 @@
+@font-face{
+	src: url('../fonts/Poppins-Bold.ttf');
+	font-family: poppinsbold;
+}
+@font-face{
+	src: url('../fonts/Poppins-Regular.ttf');
+	font-family: poppinsreg;
+}
+.container{
+	max-width: 1100px !important;
+	margin: 0 auto !important;
+}
+.topbar{
+	background-image: url('../img/bg.gif');
+	background-position: center;
+}
+.navbar{
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+}
+.logo{
+	width: 50%;
+}
+.logo img{
+	width: 50%;
+}
+.navigation{
+	width: 50%;
+}
+.navigation ul{
+	font-family: ;
+	font-size: ;
+	color: ;
+	padding: 7% 0 0 32%;
+}
+.navigation ul li{
+	display: inline-block;
+	padding: 0 10% 0 0;
+	font-family: poppinsbold;
+	font-size: 16px;
+}
+.navigation ul li a{
+	text-decoration: none;
+	color: black;
+}
+.navigation ul li :hover{
+	color: green !important;
+	transition: 0.5s ease-in-out;
+}
+.banner img{
+	width: 100% !important;
+}
+.aftrbnr{
+	background-image: url('../img/bg.gif');
+	background-position: center;
+	padding: 0px 0 5% 0;
+}
+.aftrrow1{
+	display: flex !important;
+	justify-content: space-between !important;
+	flex-wrap: wrap !important;
+}
+.aftrcol1{
+	width: 30%;
+}
+.aftrcol2{
+	width: 30%;
+}
+.aftrcol3{
+	width: 30%;
+}
+.aftrcol1 img{
+	width: 48%;
+	padding: 5% 0 0 30%
+}
+.aftrcol2 img{
+	width: 46%;
+	padding: 8% 0 0 30%
+}
+.aftrcol3 img{
+	width: 45%;
+	padding: 7% 0 0 26%
+}
+.aftrcol1 h2, .aftrcol2 h2, .aftrcol3 h2{
+    font-size: 20px;
+    color: green;
+    font-family: 'poppinsbold';
+    text-align: center;
+}
+.aftrcol1 p, .aftrcol3 p, .aftrcol2 p{
+    font-size: 15px;
+    font-family: poppinsreg;
+    color: black;
+    text-align: center;
+    margin: 7% 0 0 0;
+}
+.aftrcol1 h3, .aftrcol3 h3{
+    font-size: 18px;
+    font-family: 'poppinsbold';
+    text-align: center;
+    margin: 6% 0 0 0;
+}
+.aftrcol2 h3{
+    font-size: 18px;
+    font-family: 'poppinsbold';
+    text-align: center;
+    margin: 5% 0 0 0;
+}
+.aftrcol1 button, .aftrcol2 button{
+    width: 50%;
+    border: 2px solid green;
+    background: transparent;
+    font-size: 20px;
+    font-family: 'poppinsbold';
+    color: green;
+    margin: 7% 0 0 26%;
+    height: 40px;
+    transition: 0.5s ease-in-out;
+}
+.aftrcol3 button{
+    width: 50%;
+    border: 2px solid green;
+    background: transparent;
+    font-size: 20px;
+    font-family: 'poppinsbold';
+    color: green;
+    margin: 8% 0 0 26%;
+    height: 40px;
+    transition: 0.5s ease-in-out;
+}
+.aftrcol3 button:hover, .aftrcol2 button:hover, .aftrcol1 button:hover{
+	color: white;
+	background-color: green;
+	transition: 0.5s ease-in-out;
+	cursor: pointer;
+}
+footer{
+	background-color: green;
+}
+.mainfoot{
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	padding: 0 0 5% 0;
+	border-bottom: 2px solid white;
+}
+.foot1{
+	width: 40%;
+}
+.foot2{
+	width: 39%;
+	text-align: right;
+}
+.foot1 .p1{
+	font-family: poppinsreg;
+	color: white;
+	font-size: 15px;
+	line-height: 1.5;
+	margin:  10% 0 0 0;
+}
+.foot1 h1{
+	color: white;
+	font-size: 18px;
+	font-family: poppinsbold;
+	margin: 5% 0 0 0;
+}
+.foot1 .p2, .foot1 .p3, .foot1 .p4{
+	font-family: poppinsreg;
+	color: white;
+	font-size: 15px;
+	line-height: 1.5;
+	margin:  3% 0 0 0;
+}
+.foot2 h1{
+	color: white;
+	font-size: 18px;
+	font-family: poppinsbold;
+	margin: 10% 0 10% 0;
+}
+.foot2 ul li{
+	display: inline-block;
+	padding: 0 0 0 7%;
+}
+.foot2 ul li a{
+	text-decoration: none;
+	color: white;
+}
+.footcr p{
+	font-family: poppinsreg;
+	color: white;
+	font-size: 18px;
+	text-align: center;
+	padding: 3% 0 3% 0;
+}
